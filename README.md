@@ -4,6 +4,8 @@ A calorie and macro tracker built for fast daily logging and progress that's eas
 
 **Try it without signing up:** open the app and choose **Try the demo** (or visit `/?demo=1`). The demo has six weeks of labelled sample data, stored only in your browser.
 
+**[Read the case study](https://www.pranavvelupillai.com/work/macrotrack)** for why I rebuilt it and the product decisions behind v2.
+
 ## What it does
 
 | Screen | Highlights |
